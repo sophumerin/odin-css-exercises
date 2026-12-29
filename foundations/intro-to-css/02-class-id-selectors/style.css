@@ -1,1 +1,20 @@
 /* Add CSS Styling */
+.odd {
+    background-color: #FFC0Cb;
+    font-family: "Verdana", "DejaVu Sans", sans-serif;
+}
+
+#el-2 {
+  color: #0000FF;
+  font-size: 36px;
+}
+
+#el-3 {
+    font-size: 24px;
+}
+
+#el-4 {
+    background-color: #90ee90;
+    font-size: 24px;
+    font-weight: bold;
+}
